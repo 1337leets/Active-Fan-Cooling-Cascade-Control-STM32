@@ -1,0 +1,10 @@
+# Step test (~30 min). Manual mode, heater fixed, step in fan speed.
+# 0-900 s: the plate settles with F30.  900 s: fan F30 -> F70.  1800 s: end.
+# This single test gives both the FOPDT model (K, tau, theta) and two steady states
+# (g_nat and k_fan for the feedforward).
+# If the plate is still warming at 900 s (> 0.2 °C change in the last 2 minutes), make the times longer.
+0     M0
+0     H70
+0     F30
+900   F70
+1800  END

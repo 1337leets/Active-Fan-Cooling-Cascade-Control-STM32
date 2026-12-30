@@ -1,0 +1,9 @@
+# Fan characterization (~2 min). Heater off.
+# Result: rpm_max (100 % PWM) and n_min (speed at 0 % PWM / rpm_max)
+0    M0
+0    H0
+0    F100
+30   F0
+60   F50
+90   F100
+120  END

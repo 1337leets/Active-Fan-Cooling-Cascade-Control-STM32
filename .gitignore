@@ -1,0 +1,15 @@
+Debug/
+Release/
+Drivers/
+build/
+.settings/
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.exe
+sil_*.csv
+step_fit.png
+__pycache__/
+*.pyc
