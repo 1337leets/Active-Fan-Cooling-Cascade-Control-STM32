@@ -39,7 +39,7 @@ This fan does not stop at 0 % PWM. It still turns at 666 rpm, which is about 15 
 
 ### Safety
 
-The software trips an alarm above 55 °C, on an NTC reading that makes no sense (open or shorted sensor), or when the fan is powered but the tach reads under 100 rpm for 3 s. Over-temperature and sensor faults turn the heater off and run the fan at full speed. A fan stall turns the heater off. The over-temperature alarm only clears below 53 °C. A KSD301 60 °C thermostat in series with the heater is the hardware backup, and the pull-down resistors on the gate drives keep the heater off and the fan on while the board is in reset. LD2 blinks once a second in normal operation and fast during an alarm.
+The software trips an alarm above 55 °C, on an NTC reading that makes no sense (open or shorted sensor), or when the fan is powered but the tach reads under 100 rpm for 3 s. Over-temperature and sensor faults turn the heater off and run the fan at full speed. A fan stall turns the heater off. The over-temperature alarm only clears below 53 °C. A KSD301 60 °C thermostat in series with the heater is the hardware backup, and the bias resistors keep the rig safe while the board is in reset. R2 pulls the heater MOSFET gate low, R6 keeps Q2 off so the fan PWM wire stays high (full speed), and R10 pulls the base of Q4 up to 3.3 V so the fan supply stays on. LD2 blinks once a second in normal operation and fast during an alarm.
 
 [SAFETY_CHECKLIST.md](SAFETY_CHECKLIST.md) is the list we went through before connecting anything to the NUCLEO. The STM32G4 pins have no clamp diode to VDD, so a single 12 V wire in the wrong place kills a pin.
 
