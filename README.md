@@ -129,7 +129,7 @@ More screenshots of the ladder and of the editor's debugger are in [docs/openplc
 
 ## Team
 
-Buğra Sarıkaya, Esin Selvi and Eylül Gürel worked on this project with me.
+I did the design and the electronics, all of the code (firmware, OpenPLC version, SIL test and Python tools) and most of the presentation. Buğra Sarıkaya, Esin Selvi and Eylül Gürel bought the parts, helped me assemble the rig and helped with the presentation.
 
 ## License
 
